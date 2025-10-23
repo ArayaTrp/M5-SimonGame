@@ -1,0 +1,65 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-bottom: 5px;
+    font-family: "Oswald", serif; 
+    font-size: 65px;
+}
+
+p {
+    margin-top: 0px;
+    /* font-family: "Oswald", serif;  */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchets MS', sans-serif;
+    /* font-size: 20px;  */
+    font-weight: 400;
+}
+
+#p1 {
+    margin-top: 0px;
+    font-family: "Oswald", serif; 
+    font-size: 20px; 
+    font-weight: 600;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+    width: 220px;
+}
+
+.color-btn {
+    width: 100px;
+    height: 100px;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+#green { background-color: green; }
+#red { background-color: red; }
+#yellow { background-color: yellow; }
+#blue { background-color: blue; }
+
+.color-btn active {
+    opacity: 0.5;
+}
+
+#start-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 10px;
+    font-family: "Oswald", serif; 
+    font-size: 20px; 
+    font-weight: 600;
+}
+
+#status {
+    font-size: 18px;
+    margin-top: 10px;
+}

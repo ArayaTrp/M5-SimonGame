@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Game</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!--import font จาก google font-->
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Libre+Basskerville:ital,wght@0,400;0,700;1,400&family=Racing+Sans+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <!--css-->
+    <link rel="stylesheet" href="style.css">
+    <!--เสียง-->
+    <audio id="green-sound" src="https://s3.amazonaws.com/freecodecamp/simonSound1.mp3"></audio>
+    <audio id="red-sound" src="https://s3.amazonaws.com/freecodecamp/simonSound2.mp3"></audio>
+    <audio id="yellow-sound" src="https://s3.amazonaws.com/freecodecamps/simonSound3.mp3"></audio>
+    <audio id="blue-sound" src="https://s3.amazonaws.com/freecodecamps/simonSound4.mp3"></audio>
+
+</head>
+<body>
+    <h1>SIMON GAME</h1>
+    <p id="p1">FOLLOW THE LIGHTS, PRESS IT RIGHT !✨<br>🔴 🟢 🔵 🟡</p>
+    
+    <div class="game-board">
+        <button class="color-btn" id="green" data-color="green"></button>
+        <button class="color-btn" id="red" data-color="red"></button>
+        <button class="color-btn" id="yellow" data-color="yellow"></button>
+        <button class="color-btn" id="blue" data-color="blue"></button>
+    </div>
+    <button id="start-btn">START</button>
+    <p id="status">Press <strong> START </strong>to play! 🎮✨</strong></p> 
+    <script src="scripts.js"></script>
+</body>
+</html>
